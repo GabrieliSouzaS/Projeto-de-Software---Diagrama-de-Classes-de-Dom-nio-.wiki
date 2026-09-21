@@ -10,4 +10,5 @@ José Maike Ferreira Ferro RA: 10732694
 [Entrega 2 – Diagrama de Classes de Domínio.pdf](https://github.com/user-attachments/files/32449028/Entrega.2.Diagrama.de.Classes.de.Dominio.pdf)
 
 #Diagrama de Classes de domínio: 
+[Diagrama.pdf](https://github.com/user-attachments/files/32449122/Diagrama.pdf)
 
